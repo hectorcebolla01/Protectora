@@ -1,0 +1,15 @@
+meta {
+  name: 07b GET animals filtro DOG 200
+  type: http
+  seq: 15
+}
+
+get {
+  url: http://localhost:8080/api/v1/animals?species=DOG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+}

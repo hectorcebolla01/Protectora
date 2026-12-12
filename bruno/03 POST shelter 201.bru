@@ -1,0 +1,19 @@
+meta {
+  name: 03 POST shelter 201
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/v1/shelters
+  body: json
+  auth: none
+}
+
+body:json {
+  { "name": "Refugio Sur", "city": "Parla", "capacity": 20, "type": "PRIVATE", "foundedDate": "2021-09-01" }
+}
+
+assert {
+  res.status: eq 201
+}

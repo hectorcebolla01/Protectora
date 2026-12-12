@@ -1,0 +1,19 @@
+meta {
+  name: 09c POST animal edad fuera de rango 400
+  type: http
+  seq: 20
+}
+
+post {
+  url: http://localhost:8080/api/v1/animals
+  body: json
+  auth: none
+}
+
+body:json {
+  { "name": "Matusalén", "species": "CAT", "age": 35, "shelterId": 1 }
+}
+
+assert {
+  res.status: eq 400
+}

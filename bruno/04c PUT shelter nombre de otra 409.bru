@@ -1,0 +1,19 @@
+meta {
+  name: 04c PUT shelter nombre de otra 409
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:8080/api/v1/shelters/6
+  body: json
+  auth: none
+}
+
+body:json {
+  { "name": "Bigotes Felices", "city": "Parla", "capacity": 35, "type": "ASSOCIATION", "foundedDate": "2021-09-01" }
+}
+
+assert {
+  res.status: eq 409
+}

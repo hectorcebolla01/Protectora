@@ -1,0 +1,19 @@
+meta {
+  name: 04b PUT shelter inexistente 404
+  type: http
+  seq: 7
+}
+
+put {
+  url: http://localhost:8080/api/v1/shelters/99
+  body: json
+  auth: none
+}
+
+body:json {
+  { "name": "Refugio Sur", "city": "Parla", "capacity": 20, "type": "PRIVATE", "foundedDate": "2021-09-01" }
+}
+
+assert {
+  res.status: eq 404
+}
