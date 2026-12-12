@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: shelter-api
+  web:
+    error:
+      include-stacktrace: never   # no queremos trazas en las respuestas de error
+      include-message: always     # el mensaje de nuestra excepción aparece en el JSON de error
