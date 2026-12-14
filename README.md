@@ -1,6 +1,6 @@
 # API de Protectoras de Animales
 
-Autor/a: Héctor APELLIDO · 2º DAW · DWES · Proyecto 1
+Autor/a: Héctor Cebolla · 2º DAW · DWES · Proyecto 1
 
 ## Tema
 
